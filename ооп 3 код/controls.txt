@@ -1,0 +1,11 @@
+move_up w
+move_left r
+move_down s
+move_right d
+skip p
+use_ability b
+use_item i
+switch_display j
+quit q
+save_game k
+load_game l
