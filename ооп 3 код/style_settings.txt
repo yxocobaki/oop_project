@@ -1,0 +1,16 @@
+standard player P green
+standard ally A cyan
+standard enemy E red
+standard factory F magenta
+standard cell_1 1 none
+
+enemies player P green
+enemies enemy ! white
+enemies factory F black
+
+impassable player P green
+impassable wall X white
+
+status player p green
+status cell_1 . blue
+status cell_2 2 yellow
